@@ -1,0 +1,17 @@
+services:
+  aiops-dashboard:
+    build: .
+    ports:
+      - "8050:8050"
+    volumes:
+      - ./src:/app/src
+    environment:
+      - PYTHONUNBUFFERED=1
+      - PYTHONPATH=/app/src
+      # Opcionais: descomente ao preparar para GCP
+      # - GCP_PROJECT_ID=seu-projeto
+      # - GOOGLE_APPLICATION_CREDENTIALS=/app/keys/gcp-key.json
+      # - GCP_REGION=us-central1
+    # Para rodar localmente com intervalo de atualização customizado:
+    # - LIVE_INTERVAL_MS=2000
+    # - PORT=8050

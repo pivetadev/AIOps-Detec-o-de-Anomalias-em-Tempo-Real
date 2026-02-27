@@ -1,0 +1,58 @@
+/* AIOps Dashboard - Legibilidade do menu e tema consistente */
+
+/* Dropdown de segmentos: menu aberto com fundo e texto legíveis */
+.Select-menu-outer,
+.VirtualizedSelectFocusedOption,
+[class*="SelectMenu"] {
+  background-color: #161b22 !important;
+  color: #e6edf3 !important;
+  border: 1px solid #30363d !important;
+}
+
+.Select-option {
+  background-color: #161b22 !important;
+  color: #e6edf3 !important;
+}
+
+.Select-option.is-focused,
+.VirtualizedSelectFocusedOption {
+  background-color: #388bfd !important;
+  color: #ffffff !important;
+}
+
+.Select-value-label,
+.Select-placeholder {
+  color: #e6edf3 !important;
+}
+
+.Select-control {
+  background-color: #0d1117 !important;
+  border-color: #30363d !important;
+  color: #e6edf3 !important;
+}
+
+.Select-input input {
+  color: #e6edf3 !important;
+}
+
+.Select-arrow-zone {
+  color: #8b949e !important;
+}
+
+/* Tabelas DataTable */
+.dash-table-container .dash-spreadsheet-container .dash-spreadsheet-inner table {
+  background-color: #161b22 !important;
+  color: #e6edf3 !important;
+}
+
+.dash-table-container .dash-spreadsheet-container th,
+.dash-table-container .dash-spreadsheet-container td {
+  background-color: #161b22 !important;
+  color: #e6edf3 !important;
+  border-color: #30363d !important;
+}
+
+.dash-table-container .dash-spreadsheet-container th {
+  font-weight: 600;
+  color: #58a6ff !important;
+}
